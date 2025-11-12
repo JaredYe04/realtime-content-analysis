@@ -1,0 +1,2 @@
+uv sync
+uv run --env-file .env fastapi dev main.py
