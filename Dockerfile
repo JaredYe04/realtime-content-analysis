@@ -1,5 +1,5 @@
 # Use uv base image with Python 3.12
-FROM ghcr.io/astral-sh/uv:0.6-python3.12-bookworm-slim
+FROM dockerhub.tezign.com/tekton/astral-sh-uv:0.6-python3.12-bookworm-slim
 
 # Set working directory
 WORKDIR /app
